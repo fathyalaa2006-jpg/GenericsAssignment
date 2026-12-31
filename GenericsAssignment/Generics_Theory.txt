@@ -1,0 +1,42 @@
+
+Question 1: What is a generic class? Why use generics?
+Answer: A generic class is a class with a type parameter (T) that is specified when the class is used.
+Generics give code reuse, type safety, and better performance by avoiding boxing and casting.
+
+Question 3: What are multiple type parameters?
+Answer: A generic type can take more than one type parameter, such as Pair<TKey, TValue>. Each parameter can be a different type.
+
+Question 4: What is a generic method?
+Answer: A method that declares its own type parameter, such as Swap<T>. It can exist inside a generic or a non-generic class.
+
+Question 6: What is a generic interface?
+Answer: An interface with a type parameter, such as IRepository<T>. It defines one contract that works with many types.
+
+Question 7: What is the 'struct' constraint?
+Answer: It requires T to be a non-nullable value type, such as int or DateTime.
+
+Question 8: What is the 'class' constraint?
+Answer: It requires T to be a reference type, such as string or a class.
+
+Question 9: What is the 'new()' constraint?
+Answer: It requires T to have a public parameterless constructor, so we can write new T().
+
+Question 10: What is the interface constraint?
+Answer: It requires T to implement a specific interface, so its members can be used.
+
+Question 11: What is the base class constraint?
+Answer: It requires T to be a specific class or a class derived from it.
+
+Question 12: How do you apply multiple constraints?
+Answer: Separate them with commas after 'where T :'. The base class comes first, then interfaces, and new() comes last.
+
+Question 13: What does the 'default' keyword do in generics?
+Answer: It returns the default value of T: 0 for numbers, false for bool, and null for reference types.
+
+
+
+Question 18: How do static members work in generic types?
+Answer: Each closed type has its own copy. Counter<int>.Count and Counter<string>.Count are separate.
+
+Question 19: How can you inherit from a generic class?
+Answer: Either specify the type (class IntList : BaseList<int>) or keep it generic (class NamedList<T> : BaseList<T>).

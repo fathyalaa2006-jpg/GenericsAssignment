@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\..\..\..\Downloads\GenericsProject\Classes\Pair.cs" Link="Pair.cs" />
+    <Compile Include="..\..\..\..\..\Downloads\GenericsProject\Interfaces\IRepository.cs" Link="IRepository.cs" />
+  </ItemGroup>
+
+</Project>
